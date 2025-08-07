@@ -5,13 +5,13 @@ import { getFirestore, collection, getDocs, addDoc, query, orderBy  } from 'fire
 import { getStorage } from 'firebase/storage';
 
 const firebaseConfig = {
-  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
-  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN,
-  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID,
-  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID,
-  appId: process.env.REACT_APP_FIREBASE_APP_ID,
-  measurementId: process.env.REACT_APP_FIREBASE_MEASUREMENT_ID
+  apiKey: "AIzaSyDnyq5vhxTuoXWSo4rrDVjpDtF297stBJY",
+  authDomain: "mentii-2a174.firebaseapp.com",
+  projectId: "mentii-2a174",
+  storageBucket: "mentii-2a174.firebasestorage.app",
+  messagingSenderId: "210894663233",
+  appId: "1:210894663233:web:7c4db3cb8dfa30fc4fa0c0",
+  measurementId: "G-RX3JQ9CTTE"
 };
 
 
